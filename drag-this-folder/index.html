@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Hub</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Game Hub</h1>
+    <p>Play browser-based games in one place</p>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <label for="search" class="sr-only">Search games</label>
+      <input id="search" type="search" placeholder="Search games..." autocomplete="off" />
+    </div>
+
+    <section id="gamesGrid" class="games-grid" aria-live="polite"></section>
+    <p id="emptyState" class="empty-state" hidden>No games match your search.</p>
+  </main>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

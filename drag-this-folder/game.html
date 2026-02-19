@@ -1,0 +1,30 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play Game</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="play-page">
+  <header class="play-header">
+    <a href="index.html" class="back-link">&larr; Back</a>
+    <h1 id="gameTitle">Loading...</h1>
+  </header>
+
+  <main class="play-container">
+    <iframe
+      id="gameFrame"
+      title="Game Frame"
+      allow="autoplay; fullscreen; gamepad"
+      sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-pointer-lock allow-modals"
+      referrerpolicy="no-referrer"
+      loading="eager"
+    ></iframe>
+    <p id="gameError" class="error" hidden>Could not embed this game. Use an iframe-safe embed URL or set a proxyUrl in games.json.</p>
+  </main>
+
+  <script src="assets/game.js" defer></script>
+</body>
+</html>
+

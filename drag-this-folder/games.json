@@ -1,0 +1,75 @@
+﻿[
+  {
+    "id": "hextris",
+    "name": "Hextris",
+    "thumbnail": "https://picsum.photos/seed/hextris/640/360",
+    "url": "https://hextris.github.io/hextris/"
+  },
+  {
+    "id": "pacman-css",
+    "name": "Pac-Man CSS",
+    "thumbnail": "https://picsum.photos/seed/pacman/640/360",
+    "url": "https://codepen.io/jh3y/embed/preview/LYNvmgM"
+  },
+  {
+    "id": "tower-building",
+    "name": "Tower Building",
+    "thumbnail": "https://picsum.photos/seed/tower/640/360",
+    "url": "https://www.onlinegames.io/games/2022/unity2/tower-builder/index.html"
+  },
+  {
+    "id": "javascript-snake",
+    "name": "JavaScript Snake",
+    "thumbnail": "https://picsum.photos/seed/snake/640/360",
+    "url": "https://playsnake.org/"
+  },
+  {
+    "id": "roblox",
+    "name": "Roblox",
+    "thumbnail": "https://picsum.photos/seed/roblox/640/360",
+    "proxyUrl": "/proxy?url=https%3A%2F%2Fwww.roblox.com%2Fdiscover%2F",
+    "url": "https://www.roblox.com/discover/"
+  },
+  {
+    "id": "krunker",
+    "name": "Krunker",
+    "thumbnail": "https://picsum.photos/seed/krunker/640/360",
+    "url": "https://krunker.io/"
+  },
+  {
+    "id": "1v1-lol",
+    "name": "1v1.LOL",
+    "thumbnail": "https://picsum.photos/seed/1v1lol/640/360",
+    "url": "https://1v1.lol/"
+  },
+  {
+    "id": "2048",
+    "name": "2048",
+    "thumbnail": "https://picsum.photos/seed/2048/640/360",
+    "url": "https://play2048.co/"
+  },
+  {
+    "id": "slither",
+    "name": "Slither.io",
+    "thumbnail": "https://picsum.photos/seed/slither/640/360",
+    "url": "https://slither.io/"
+  },
+  {
+    "id": "agar",
+    "name": "Agar.io",
+    "thumbnail": "https://picsum.photos/seed/agar/640/360",
+    "url": "https://agar.io/"
+  },
+  {
+    "id": "tunnel-rush",
+    "name": "Tunnel Rush",
+    "thumbnail": "https://picsum.photos/seed/tunnelrush/640/360",
+    "url": "https://www.crazygames.com/embed/tunnel-rush"
+  },
+  {
+    "id": "basket-random",
+    "name": "Basket Random",
+    "thumbnail": "https://picsum.photos/seed/basketrandom/640/360",
+    "url": "https://www.crazygames.com/embed/basket-random"
+  }
+]
